@@ -1,5 +1,6 @@
+data/
+yolov8n.pt
+results/
+*.png
 nissan_env/
 __pycache__/
-*.pyc
-*.png
-results/
